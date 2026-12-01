@@ -152,6 +152,14 @@ h3.sub{font-size:1.5rem; margin-top:56px}
 .daw figure{margin:0; border:1px solid var(--line); border-radius:4px; overflow:hidden; background:var(--steel-deep)}
 .daw figcaption{padding:10px 14px; font-size:.82rem; color:var(--dim)}
 .proof{font-size:.74rem; color:var(--dim); margin-top:14px}
+
+/* listen: one native player per tab, no script */
+.tracks{list-style:none; margin:24px 0 0; padding:0; border:1px solid var(--line); border-radius:4px; background:var(--steel-deep)}
+.tracks li{display:grid; grid-template-columns:150px 1fr; align-items:center; gap:16px; padding:12px 16px 12px 14px; border-left:3px solid var(--accent); min-width:0}
+.tracks li + li{border-top:1px solid var(--line)}
+.tracks .tname{font-family:var(--serif); font-size:1.15rem; color:var(--text)}
+.tracks audio{width:100%; min-width:0; height:40px; color-scheme:dark}
+@media (max-width:560px){.tracks li{grid-template-columns:1fr; gap:6px}}
 .product .thumb.proto img{object-position:center top}
 .product .thumb .tag{position:absolute; left:10px; bottom:10px; font-family:var(--mono); font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; background:rgba(11,13,15,.85); color:var(--text); border:1px solid var(--line); padding:5px 8px}
 .product .thumb{aspect-ratio:16/9}
@@ -415,6 +423,18 @@ footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px))}
     </div>
 
     <p class="proof mono">Every screenshot in this gallery is the real plugin, not a render or a mock-up. The photographs elsewhere on this page are mood images, not the product.</p>
+
+    <div class="listen" id="listen">
+      <h3 class="sub">Listen</h3>
+      <p class="lede">Rendered from the plugin at its default settings (Atmosphere set to Minor), level-matched, nothing else added.</p>
+      <ul class="tracks">
+        <li style="--accent:var(--bass)"><span class="tname">Bass</span><audio controls preload="none" src="audio/01-bass-offbeat-142bpm.mp3"></audio></li>
+        <li style="--accent:var(--melody)"><span class="tname">Melody</span><audio controls preload="none" src="audio/02-melody-crystal-bell-142bpm.mp3"></audio></li>
+        <li style="--accent:var(--atmos)"><span class="tname">Atmosphere</span><audio controls preload="none" src="audio/03-atmosphere-minor-chords-60bpm.mp3"></audio></li>
+        <li style="--accent:var(--nature)"><span class="tname">Nature</span><audio controls preload="none" src="audio/04-nature-wolf-60bpm.mp3"></audio></li>
+        <li style="--accent:var(--master)"><span class="tname">All four tabs</span><audio controls preload="none" src="audio/05-sequence-all-tabs-142bpm.mp3"></audio></li>
+      </ul>
+    </div>
 
     <dl class="specs">
       <div><dt>Version</dt><dd>v2</dd></div>
