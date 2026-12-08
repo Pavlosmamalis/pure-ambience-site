@@ -32,7 +32,7 @@ One label for the whole site on purpose: Gumroad treats `referrer=` as a referri
 
 - No link to Gumroad has `rel="noreferrer"`. (The Instagram link has `rel="noopener"` only, which keeps the referrer.)
 - Both pages set `<meta name="referrer" content="strict-origin-when-cross-origin">`. That is the browser default written down, so a future host or header change cannot quietly switch it off. It sends `https://pureambienceaudio.com/` (origin only, never the full path) to Gumroad.
-- The overlay checkout is Gumroad's own script (`https://gumroad.com/js/gumroad.js`). We could not read that script from our build sandbox (blocked), so how it forwards the label inside the overlay is not verified by us; the label is on the link itself, which is what Gumroad's help page documents.
+- The overlay checkout is Gumroad's own script (`https://gumroad.com/js/gumroad.js`). We have not checked how that script passes the label on inside the overlay; the label is on the link itself, which is what Gumroad's help page documents.
 
 ## How to read it in Gumroad
 
