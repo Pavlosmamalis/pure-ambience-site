@@ -16,7 +16,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PureAmbience wordmark over a moss-covered concrete glasshouse (mood image)">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PureAmbience: the catalog">
+<meta name="twitter:description" content="PureAmbience makes plugins for psytrance, dark-psy, psycore, hi-tech and dark-ambient producers. Pure Ambience is out now; Rolling Gate and Nature Grains are in development.">
 <meta name="twitter:image" content="https://pureambienceaudio.com/img/og-image-1200x630.jpg">
+<meta name="twitter:image:alt" content="PureAmbience wordmark over a moss-covered concrete glasshouse (mood image)">
+<!-- Keep the origin on outbound clicks so Gumroad analytics can credit this site (see TRACKING.md). -->
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#141619">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -248,6 +253,32 @@ footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px))}
 .foot-links a{text-decoration:none; color:var(--dim)}
 .foot-links a:hover{color:var(--nature)}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://pureambienceaudio.com/products.html#pure-ambience",
+  "name": "Pure Ambience",
+  "description": "Four engines. One signal. Built for the dark side of psy.",
+  "url": "https://pureambienceaudio.com/products.html#pure-ambience",
+  "image": [
+    "https://pureambienceaudio.com/img/ui-bass-1040.jpg",
+    "https://pureambienceaudio.com/img/ui-melody-1040.jpg",
+    "https://pureambienceaudio.com/img/ui-atmosphere-1040.jpg",
+    "https://pureambienceaudio.com/img/ui-nature-1040.jpg",
+    "https://pureambienceaudio.com/img/ui-master-1040.jpg"
+  ],
+  "brand": {"@type": "Brand", "name": "PureAmbience"},
+  "offers": {
+    "@type": "Offer",
+    "price": "11.99",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock",
+    "url": "https://vls7.gumroad.com/l/pure-ambience",
+    "seller": {"@type": "Organization", "name": "PureAmbience", "url": "https://pureambienceaudio.com/"}
+  }
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -309,7 +340,7 @@ footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px))}
           <p class="desc">Four engines. One signal. Built for the dark side of psy.</p>
           <div class="foot">
             <span class="price">&pound;11.99</span>
-            <a class="btn btn-primary" href="https://vls7.gumroad.com/l/pure-ambience" data-gumroad-overlay-checkout="true">Buy on Gumroad</a>
+            <a class="btn btn-primary" href="https://vls7.gumroad.com/l/pure-ambience?referrer=https://pureambienceaudio.com" data-gumroad-overlay-checkout="true">Buy on Gumroad</a>
             <a class="btn btn-ghost" href="#pure-ambience">Details</a>
           </div>
         </div>
@@ -422,7 +453,7 @@ footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px))}
       </figure>
     </div>
 
-    <p class="proof mono">Every screenshot in this gallery is the real plugin, not a render or a mock-up. The photographs elsewhere on this page are mood images, not the product.</p>
+    <p class="proof mono">Every image in this gallery is the real plugin editor from the v2 build, rendered straight from its code, not a mock-up. The photographs elsewhere on this page are mood images, not the product.</p>
 
     <div class="listen" id="listen">
       <h3 class="sub">Listen</h3>
@@ -469,7 +500,7 @@ footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px))}
     <h2>Pure Ambience, on Gumroad.</h2>
     <div class="price">&pound;11.99 &middot; VST3 + AU (macOS) &middot; VST3 (Windows) &middot; instant download</div>
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://vls7.gumroad.com/l/pure-ambience" data-gumroad-overlay-checkout="true">Buy on Gumroad &rarr;</a>
+      <a class="btn btn-primary" href="https://vls7.gumroad.com/l/pure-ambience?referrer=https://pureambienceaudio.com" data-gumroad-overlay-checkout="true">Buy on Gumroad &rarr;</a>
     </div>
     <p class="note">The macOS build isn't Apple-notarized yet, so first launch may show a security prompt.</p>
   </div>
@@ -484,7 +515,7 @@ footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px))}
       <div class="mono">PUREAMBIENCE</div>
     </div>
     <div class="foot-links">
-      <a href="https://vls7.gumroad.com/l/pure-ambience">Gumroad</a>
+      <a href="https://vls7.gumroad.com/l/pure-ambience?referrer=https://pureambienceaudio.com">Gumroad</a>
       <a href="https://www.instagram.com/pureambience.plugins/" rel="noopener">Instagram</a>
       <a href="mailto:pure.ambience.official@outlook.com">pure.ambience.official@outlook.com</a>
     </div>
