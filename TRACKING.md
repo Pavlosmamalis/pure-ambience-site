@@ -16,8 +16,8 @@ So a view or a sale that starts on this site is credited to `pureambienceaudio.c
 
 | Page | Link | Opens | Label |
 |---|---|---|---|
-| `products.html` | Catalog card, "Buy on Gumroad" | Gumroad overlay checkout (`data-gumroad-overlay-checkout`) | `referrer=https://pureambienceaudio.com` |
-| `products.html` | Buy section, "Buy on Gumroad →" | Gumroad overlay checkout | same |
+| `products.html` | Catalog card, "Get it on Gumroad" | Gumroad overlay checkout (`data-gumroad-overlay-checkout`) | `referrer=https://pureambienceaudio.com` |
+| `products.html` | Buy section, "Get it on Gumroad →" | Gumroad overlay checkout | same |
 | `products.html` | Footer, "Gumroad" | Gumroad product page | same |
 | `index.html` | Footer, "Gumroad" | Gumroad product page | same |
 
